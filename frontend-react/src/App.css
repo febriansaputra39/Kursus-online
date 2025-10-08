@@ -1,0 +1,35 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5f6fa;
+  margin: 0;
+  color: #2f3640;
+}
+
+.container, .form-container, .thankyou {
+  text-align: center;
+  margin-top: 80px;
+  padding: 20px;
+}
+
+.btn {
+  background-color: #0077ff;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background-color: #005ed6;
+}
+
+input {
+  display: block;
+  width: 300px;
+  margin: 10px auto;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
